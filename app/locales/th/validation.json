@@ -1,0 +1,21 @@
+{
+    "usernameRequired": "จำเป็นต้องกรอกชื่อผู้ใช้",
+    "passwordRequired": "จำเป็นต้องกรอกรหัสผ่าน",
+    "confirmPasswordRequired": "จำเป็นต้องยืนยันรหัสผ่าน",
+    "bankRequired": "จำเป็นต้องเลือกธนาคาร",
+    "accountNumberRequired": "จำเป็นต้องกรอกหมายเลขบัญชี",
+    "accountNameRequired": "จำเป็นต้องกรอกชื่อบัญชี",
+    "phoneRequired": "จำเป็นต้องกรอกหมายเลขโทรศัพท์",
+    "qrRequired": "จำเป็นต้องอัปโหลดภาพ QR",
+    "passwordMismatch": "รหัสผ่านไม่ตรงกัน",
+    "formInvalid": "กรุณาแก้ไขข้อมูลให้ถูกต้องในแบบฟอร์ม",
+    "createFailed": "ไม่สามารถสร้างสมาชิกได้",
+    "usernameError": "ข้อผิดพลาดชื่อผู้ใช้:",
+    "passwordError": "ข้อผิดพลาดรหัสผ่าน:",
+    "bankError": "ข้อผิดพลาดธนาคาร:",
+    "accountError": "ข้อผิดพลาดบัญชี:",
+    "loadFailed": "ไม่สามารถโหลดข้อมูลฟอร์มได้",
+    "unexpectedError": "เกิดข้อผิดพลาดที่ไม่คาดคิด",
+    "createRetry": "ไม่สามารถสร้างสมาชิก กรุณาลองใหม่อีกครั้ง",
+    "createSuccess": "สร้างสมาชิกสำเร็จแล้ว!"
+  }

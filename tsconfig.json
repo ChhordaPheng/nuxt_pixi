@@ -1,0 +1,16 @@
+{
+   "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./*"],
+      "@/*": ["./*"],
+      "@app/*": ["./app/*"],
+      "#app": [".nuxt/app"]
+    },
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0"
+  },
+  "exclude": ["node_modules"]
+}

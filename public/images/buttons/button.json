@@ -1,0 +1,116 @@
+{"frames": {
+
+"add_btn.png":
+{
+  "frame": {"x":186,"y":370,"w":766,"h":770},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":766,"h":770},
+  "sourceSize": {"w":766,"h":770}
+},
+"close_btn.png":
+{
+  "frame": {"x":0,"y":1140,"w":921,"h":707},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":921,"h":707},
+  "sourceSize": {"w":921,"h":707}
+},
+"exit_btn.png":
+{
+  "frame": {"x":370,"y":184,"w":185,"h":185},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":185,"h":185},
+  "sourceSize": {"w":185,"h":185}
+},
+"fullscreen_btn.png":
+{
+  "frame": {"x":0,"y":0,"w":165,"h":163},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":165,"h":163},
+  "sourceSize": {"w":165,"h":163}
+},
+"home_btn.png":
+{
+  "frame": {"x":515,"y":0,"w":184,"h":184},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":184,"h":184},
+  "sourceSize": {"w":184,"h":184}
+},
+"left_btn.png":
+{
+  "frame": {"x":165,"y":0,"w":165,"h":164},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":165,"h":164},
+  "sourceSize": {"w":165,"h":164}
+},
+"menu_btn.png":
+{
+  "frame": {"x":330,"y":0,"w":185,"h":183},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":185,"h":183},
+  "sourceSize": {"w":185,"h":183}
+},
+"result_btn.png":
+{
+  "frame": {"x":740,"y":184,"w":185,"h":186},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":185,"h":186},
+  "sourceSize": {"w":185,"h":186}
+},
+"right_btn.png":
+{
+  "frame": {"x":555,"y":184,"w":185,"h":185},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":185,"h":185},
+  "sourceSize": {"w":185,"h":185}
+},
+"setting_btn.png":
+{
+  "frame": {"x":0,"y":370,"w":186,"h":185},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":186,"h":185},
+  "sourceSize": {"w":186,"h":185}
+},
+"statement_btn.png":
+{
+  "frame": {"x":184,"y":184,"w":186,"h":184},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":186,"h":184},
+  "sourceSize": {"w":186,"h":184}
+},
+"tick_btn.png":
+{
+  "frame": {"x":699,"y":0,"w":185,"h":184},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":185,"h":184},
+  "sourceSize": {"w":185,"h":184}
+},
+"transaction_btn.png":
+{
+  "frame": {"x":0,"y":184,"w":184,"h":185},
+  "rotated": false,
+  "trimmed": false,
+  "spriteSourceSize": {"x":0,"y":0,"w":184,"h":185},
+  "sourceSize": {"w":184,"h":185}
+}},
+"meta": {
+  "app": "https://www.codeandweb.com/texturepacker",
+  "version": "1.1",
+  "image": "button.png",
+  "format": "RGBA8888",
+  "size": {"w":952,"h":1847},
+  "scale": "1",
+  "smartupdate": "$TexturePacker:SmartUpdate:4664eb368fda0a0a90ba7c5565e5b232:cbb9463b6223bb86c8af56159a2c46ae:c39245c3a59c1712d97d26c862b4cbc5$"
+}
+}

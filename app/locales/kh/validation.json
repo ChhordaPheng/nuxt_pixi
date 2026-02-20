@@ -1,0 +1,21 @@
+{
+    "usernameRequired": "ត្រូវការឈ្មោះអ្នកប្រើ",
+    "passwordRequired": "ត្រូវការពាក្យសម្ងាត់",
+    "confirmPasswordRequired": "ត្រូវការបញ្ជាក់ពាក្យសម្ងាត់",
+    "bankRequired": "ត្រូវជ្រើសធនាគារ",
+    "accountNumberRequired": "ត្រូវការលេខគណនី",
+    "accountNameRequired": "ត្រូវការឈ្មោះគណនី",
+    "phoneRequired": "ត្រូវការលេខទូរស័ព្ទ",
+    "qrRequired": "ត្រូវការរូបភាព QR",
+    "passwordMismatch": "ពាក្យសម្ងាត់មិនត្រូវគ្នា",
+    "formInvalid": "សូមកែបំពេញទម្រង់ឲ្យបានត្រឹមត្រូវ",
+    "createFailed": "បរាជ័យក្នុងការបង្កើតសមាជិក",
+    "usernameError": "បញ្ហាចំពោះឈ្មោះអ្នកប្រើ:",
+    "passwordError": "បញ្ហាចំពោះពាក្យសម្ងាត់:",
+    "bankError": "បញ្ហាចំពោះធនាគារ:",
+    "accountError": "បញ្ហាចំពោះគណនី:",
+    "loadFailed": "មិនអាចទាញយកទិន្នន័យទម្រង់បានទេ",
+    "unexpectedError": "មានបញ្ហាមិនរំពឹងទុក",
+    "createRetry": "បរាជ័យក្នុងការបង្កើតសមាជិក សូមព្យាយាមម្ដងទៀត",
+    "createSuccess": "បង្កើតសមាជិកបានជោគជ័យ!"
+  }

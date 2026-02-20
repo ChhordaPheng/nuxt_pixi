@@ -1,0 +1,60 @@
+{"frames": {
+
+"coin1.svg":
+{
+	"frame": {"x":0,"y":0,"w":316,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":316,"h":292},
+	"sourceSize": {"w":316,"h":292}
+},
+"coin2.svg":
+{
+	"frame": {"x":0,"y":292,"w":314,"h":293},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":293},
+	"sourceSize": {"w":314,"h":293}
+},
+"coin3.svg":
+{
+	"frame": {"x":0,"y":585,"w":316,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":316,"h":292},
+	"sourceSize": {"w":316,"h":292}
+},
+"coin4.svg":
+{
+	"frame": {"x":0,"y":877,"w":314,"h":293},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":293},
+	"sourceSize": {"w":314,"h":293}
+},
+"coin5.svg":
+{
+	"frame": {"x":0,"y":1170,"w":316,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":316,"h":292},
+	"sourceSize": {"w":316,"h":292}
+},
+"coin6.svg":
+{
+	"frame": {"x":0,"y":1462,"w":316,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":316,"h":292},
+	"sourceSize": {"w":316,"h":292}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "coins.png",
+	"format": "RGBA8888",
+	"size": {"w":316,"h":1754},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5a07abd1e7ababac491187fec4e9f697:9df38499f2c253abd867da5afa3bcbe1:51f960d29b2cb2ae0010061540f14fb7$"
+}
+}

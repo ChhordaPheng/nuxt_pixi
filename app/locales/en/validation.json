@@ -1,0 +1,21 @@
+{
+    "usernameRequired": "Username is required",
+    "passwordRequired": "Password is required",
+    "confirmPasswordRequired": "Confirm password is required",
+    "bankRequired": "Bank selection is required",
+    "accountNumberRequired": "Account number is required",
+    "accountNameRequired": "Account name is required",
+    "phoneRequired": "Phone number is required",
+    "qrRequired": "QR image is required",
+    "passwordMismatch": "Passwords do not match",
+    "formInvalid": "Please correct the errors in the form",
+    "createFailed": "Failed to create member",
+    "usernameError": "Username error:",
+    "passwordError": "Password error:",
+    "bankError": "Bank error:",
+    "accountError": "Account error:",
+    "loadFailed": "Failed to load form data",
+    "unexpectedError": "An unexpected error occurred",
+    "createRetry": "Failed to create member. Please try again.",
+    "createSuccess": "Member created successfully!"
+  }
